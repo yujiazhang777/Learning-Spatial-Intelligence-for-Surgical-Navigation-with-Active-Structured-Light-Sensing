@@ -6,7 +6,9 @@ This project includes active structured-light surface reconstruction, marker-bas
 
 ## Fiducial-based radiation device tracking from surveillance camera observations
 
-[View the tracking demo (MP4, 9.76 MiB)](Marker_based_IORT_3D_tracking.mp4) | [Download video](https://github.com/yujiazhang777/Learning-Spatial-Intelligence-for-Surgical-Navigation-with-Active-Structured-Light-Sensing/raw/refs/heads/main/Marker_based_IORT_3D_tracking.mp4)
+https://github.com/user-attachments/assets/87243468-a228-4ccc-b538-35660acd8b47
+
+[Download video (MP4, 9.76 MiB)](https://github.com/yujiazhang777/Learning-Spatial-Intelligence-for-Surgical-Navigation-with-Active-Structured-Light-Sensing/raw/refs/heads/main/Marker_based_IORT_3D_tracking.mp4)
 
 ## Citation
 
