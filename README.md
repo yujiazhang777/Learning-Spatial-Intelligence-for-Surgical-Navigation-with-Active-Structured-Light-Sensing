@@ -4,6 +4,10 @@ Research code and visualization tools associated with **Learning Spatial Intelli
 
 This project includes active structured-light surface reconstruction, marker-based IORT device tracking, and visualization of reconstructed surfaces and device trajectories in a shared coordinate frame.
 
+## Marker-based 3D IORT tracking
+
+[View the tracking demo (MP4, 9.76 MiB)](Marker_based_IORT_3D_tracking.mp4) | [Download video](https://github.com/yujiazhang777/Learning-Spatial-Intelligence-for-Surgical-Navigation-with-Active-Structured-Light-Sensing/raw/refs/heads/main/Marker_based_IORT_3D_tracking.mp4)
+
 ## Citation
 
 If this work supports your research, please cite our paper:
